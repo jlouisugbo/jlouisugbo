@@ -25,8 +25,6 @@ I'm a software engineer in Atlanta, currently at **PrizePicks**, and a CS studen
 
 ![Go, TypeScript, React, PostgreSQL, Docker](https://skillicons.dev/icons?i=go,ts,react,postgres,docker)
 
-![Top languages](./profile/top-langs.svg)
-
 ## Away from work
 
 DMing Daggerheart, playing video games, learning to compose game music and play jazz piano, and tinkering with my home lab.
