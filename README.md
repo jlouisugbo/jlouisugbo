@@ -1,8 +1,12 @@
-# Hey, I'm Joel 👋
+![Joel Louis-Ugbo, software engineer in Atlanta](./assets/banner.svg)
 
-I'm a software engineer in Atlanta, currently at **PrizePicks**, and a CS student at **Georgia Tech** (graduating spring 2028). I mostly build with **Go**, **TypeScript** and **React**.
+[![Website](https://img.shields.io/badge/Website-joelcodes.dev-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joelcodes.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jlouisugbo)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jlouisugbo@gmail.com)
 
-[Website](https://joelcodes.dev) · [LinkedIn](https://www.linkedin.com/in/jlouisugbo) · [Email](mailto:jlouisugbo@gmail.com)
+## Hey, I'm Joel 👋
+
+I'm a software engineer at **PrizePicks** and a CS student at **Georgia Tech** (graduating spring 2028). I mostly build with **Go**, **TypeScript** and **React**.
 
 ## Experience
 
@@ -14,7 +18,7 @@ I'm a software engineer in Atlanta, currently at **PrizePicks**, and a CS studen
 
 - **[GT Planner](https://github.com/jlouisugbo/gtplanner)**: degree planning for Georgia Tech students, with drag-and-drop semesters, prerequisite validation and requirement tracking. *React, TypeScript, Django REST, Supabase*
 - **[Daggerheart VTT](https://github.com/jlouisugbo/daggerheart-vtt)**: local-first virtual tabletop with grid boards, fog of war and optional multi-device sync. *React, Hono, Postgres*
-- **sentryd** *(in progress)*: a DNS-blocking daemon and CLI for accountability, which I'm building to learn Go systems programming. *Go, SQLite*
+- **[MeditateDNS](https://github.com/jlouisugbo/MeditateDNS)**: a local DNS blocker for macOS and Windows with accountability alerts and streak tracking. *Rust, SQLite*
 
 ## Currently
 
@@ -23,8 +27,11 @@ I'm a software engineer in Atlanta, currently at **PrizePicks**, and a CS studen
 
 ## Toolbox
 
-![Go, TypeScript, React, PostgreSQL, Docker](https://skillicons.dev/icons?i=go,ts,react,postgres,docker)
+![Go, TypeScript, React, Python, Rust, Django, PostgreSQL, Supabase, Docker](https://skillicons.dev/icons?i=go,ts,react,py,rust,django,postgres,supabase,docker)
 
-## Away from work
+## Side quests
 
-DMing Daggerheart, playing video games, learning to compose game music and play jazz piano, and tinkering with my home lab.
+- 🎲 DMing Daggerheart
+- 🎮 Playing video games
+- 🎹 Learning to compose game music and play jazz piano
+- 🖥️ Tinkering with my home lab
