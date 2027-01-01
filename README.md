@@ -16,6 +16,7 @@ I'm a software engineer at **PrizePicks** and a CS student at **Georgia Tech** (
 
 ## Projects
 
+- **[shardworld](https://github.com/jlouisugbo/shardworld)**: an experimental Minecraft server that splits its world into shards and hands players between them, with the ownership rules formally proved. *Rust, Tokio, Verus*
 - **[GT Planner](https://github.com/jlouisugbo/gtplanner)**: degree planning for Georgia Tech students, with drag-and-drop semesters, prerequisite validation and requirement tracking. *React, TypeScript, Django REST, Supabase*
 - **[Daggerheart VTT](https://github.com/jlouisugbo/daggerheart-vtt)**: local-first virtual tabletop with grid boards, fog of war and optional multi-device sync. *React, Hono, Postgres*
 - **[MeditateDNS](https://github.com/jlouisugbo/MeditateDNS)**: a local DNS blocker for macOS and Windows with accountability alerts and streak tracking. *Rust, SQLite*
